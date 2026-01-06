@@ -1,5 +1,9 @@
 # DAG Community
 
+Public repo - 
+
+https://github.com/AI-Solutions-KK/dag-community.git
+
 > **Note**  
 > This repository is the **community-facing workspace** for DAG — a domain-agnostic GenAI framework.  
 > The **core orchestration engine is maintained privately** and released via PyPI.  
@@ -8,7 +12,7 @@
 ---
 # DAG
 
-> **Note**  
+> ### Status  
 > This project is under active development and is planned for public release on **PyPI (Python Package Index)** soon.  
 > The repository is open to the community for review, discussion, and early collaboration.
 

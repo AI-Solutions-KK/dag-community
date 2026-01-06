@@ -1,0 +1,17 @@
+app:
+  name: "Lora Finance Assistant"
+
+documents:
+  path: "./documents"
+
+retrieval:
+  enabled: true
+  top_k: 3
+
+llm:
+  enabled: true
+  provider: "grok"
+  model: "llama-3.1"
+
+cost_policy:
+  allow_llm: true
